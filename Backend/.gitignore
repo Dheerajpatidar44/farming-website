@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+venv/
+env/
+.env
+
+# Environment variables
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Build output
+dist/
+build/
+__pycache__/
+*.pyc
+*.pyo
+
+# Database
+*.sqlite3
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+.coverage
+node_modules/
+.env

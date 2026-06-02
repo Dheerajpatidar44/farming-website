@@ -1,0 +1,187 @@
+{
+  "features_heading": "Our Features",
+  "features": [
+    {
+      "title": "Tailored Fertilizer Plans",
+      "description": "Receive customized recommendations based on your soil's unique composition to maximize crop yield."
+    },
+    {
+      "title": "Advanced Soil Analysis",
+      "description": "Utilizing cutting-edge lab technology for precise and reliable soil nutrient assessments."
+    },
+    {
+      "title": "Local Expertise",
+      "description": "Services tailored to the agricultural needs and soil types specific to your region."
+    },
+    {
+      "title": "Irrigation Optimization",
+      "description": "Smart water management solutions to conserve water and improve crop hydration."
+    },
+    {
+      "title": "Yield Forecasting",
+      "description": "Data-driven predictions to help plan your harvest and maximize profits."
+    },
+    {
+      "title": "Sustainable Practices",
+      "description": "Eco-friendly farming methods that protect soil health and promote biodiversity."
+    }
+  ],
+  "faq_title": "Frequently Asked Questions",
+  "faq_subtitle": "Have questions? We’ve got answers to help you better understand our services and products.",
+  "faqs": [
+    {
+      "question": "What is Hygenix Crop Care?",
+      "answer": "Hygenix Crop Care offers organic and science-based solutions to help farmers improve soil health, increase yields, and protect crops naturally."
+    },
+    {
+      "question": "Are your products eco-friendly?",
+      "answer": "Yes, all our solutions are biodegradable, non-toxic, and safe for both humans and the environment."
+    },
+    {
+      "question": "How can I place an order?",
+      "answer": "You can browse products on our website and order online or contact our sales team directly for bulk inquiries."
+    },
+    {
+      "question": "Do you provide soil testing services?",
+      "answer": "Yes, we offer professional soil testing services to help optimize your crop's nutrition and growth plan."
+    }
+  ],
+  "why_heading": "Why Choose Us?",
+  "why_description": "We combine scientific expertise with local knowledge to provide accurate soil testing and personalized solutions, helping farmers boost productivity and preserve soil health.",
+  "reasons": [
+    {
+      "title": "Accurate Reports",
+      "desc": "Reliable and comprehensive soil testing with detailed nutrient and pH analysis tailored to your farm’s needs."
+    },
+    {
+      "title": "Fast Turnaround",
+      "desc": "Receive your soil report within 48 hours without compromising on accuracy or quality."
+    },
+    {
+      "title": "Certified Labs",
+      "desc": "Our labs meet all national and international standards, ensuring trustworthy and standardized results."
+    },
+    {
+      "title": "Trusted by Thousands",
+      "desc": "Thousands of farmers across Madhya Pradesh rely on our expert services for better yield and soil health."
+    }
+  ],
+   "how_heading": "How It Works",
+  "steps": [
+    {
+      "title": "1. Collect Soil Sample",
+      "desc": "Follow simple guidelines to collect soil samples from your farm for accurate results.",
+      "alt": "Collect Soil Sample"
+    },
+    {
+      "title": "2. Lab Testing",
+      "desc": "Our certified labs analyze your soil sample for nutrient content and pH levels.",
+      "alt": "Lab Testing"
+    },
+    {
+      "title": "3. Get Detailed Report",
+      "desc": "Receive a comprehensive soil health report along with tailored fertilizer recommendations.",
+      "alt": "Report Delivery"
+    }
+  ],
+  "hygenix": {
+    "title": "Hygenix Crop Care",
+    "subtitle": "Natural, Organic Solutions for Thriving Crops",
+    "description": "Discover the power of nature with Hygenix. Our eco-friendly crop solutions enhance growth, improve soil health, and protect your harvest – the organic way.",
+    "button": "Explore Products"
+  },
+  "heading": "What Our Clients Say",
+  "testimonials": [
+    {
+      "name": "Ravi Kumar",
+      "location": "Indore, MP",
+      "feedback": "Their soil testing service helped me increase my wheat crop yield by 25%. Highly recommended!"
+    },
+    {
+      "name": "Anjali Sharma",
+      "location": "Bhopal, MP",
+      "feedback": "Accurate reports and timely delivery. The fertilizer suggestions were spot on."
+    },
+    {
+      "name": "Suresh Patel",
+      "location": "Ujjain, MP",
+      "feedback": "Excellent customer support and detailed soil analysis. The best soil testing I've experienced."
+    },
+    {
+      "name": "Pooja Verma",
+      "location": "Indore, MP",
+      "feedback": "The recommendations helped me optimize fertilizer usage, saving costs while improving soil health."
+    },
+    {
+      "name": "Rahul Singh",
+      "location": "Bhopal, MP",
+      "feedback": "I appreciate the clear, easy-to-understand reports. It made soil management so much simpler!"
+    },
+    {
+      "name": "Sunita Joshi",
+      "location": "Ujjain, MP",
+      "feedback": "Fast turnaround and very professional service. My farm’s productivity has noticeably improved."
+    }
+  ],
+  "cta": {
+    "title": "Ready to improve your farm’s productivity with proven science?",
+    "button": "Contact Us Today"
+  },
+  "newsletter": {
+    "title": "Stay in the Loop ",
+    "subtitle": "Get expert tips, crop insights, and exclusive offers delivered to your inbox. No spam, we promise!",
+    "placeholder": "Enter your email address",
+    "button": "Subscribe",
+    "disclaimer": "By subscribing, you agree to receive occasional updates from Hygenix."
+  },
+    "header": {
+    "home": "Home",
+    "products": "Products",
+    "seeds": "Seeds",
+    "soilTesting": "Soil Testing",
+    "about": "About",
+    "blogs": "Blogs",
+    "contact": "Contact",
+    "getInTouch": "Get in Touch"
+  },
+  "footer": {
+    "description": "Empowering farmers through science-backed soil testing and crop advisory services. Improving productivity, sustainably.",
+    "quickLinks": "Quick Links",
+    "aboutUs": "About Us",
+    "services": "Services",
+    "contact": "Contact",
+    "blog": "Blog",
+    "newsletter": "Newsletter",
+    "newsletterDesc": "Get soil tips & offers directly in your inbox.",
+    "emailPlaceholder": "Your email",
+    "subscribe": "Subscribe",
+    "contactUs": "Contact Us",
+    "rightsReserved": "All rights reserved.",
+    "terms": "Terms of Use",
+    "privacy": "Privacy Policy",
+    "cookies": "Cookie Policy"
+  },
+  "ourProducts": {
+    "title": "Crafted by Nature, Guided by Our Mind",
+    "subtitle": "Innovative products blending natural wisdom with smart technology – the future of farming, today.",
+    "products": [
+      {
+        "name": "Smart Soil Analysis Kit",
+        "description": "AI-powered tools to analyze soil health with precision."
+      },
+      {
+        "name": "Crop Intelligence Booster",
+        "description": "Empowering crops with natural growth algorithms."
+      },
+      {
+        "name": "Organic Mindful Fertilizer",
+        "description": "Balanced nutrients based on AI nutrient mapping."
+      },
+      {
+        "name": "Neuro-Pest Defender",
+        "description": "Eco-conscious pest repellent with smart release tech."
+      }
+    ]
+  }
+}
+
